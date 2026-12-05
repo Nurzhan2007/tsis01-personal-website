@@ -74,6 +74,8 @@ p { margin: 0 0 1em; }
 }
 .brand span { color: var(--accent); }
 
+.lang-switch { order: 1; }
+.menu-toggle { order: 2; }
 .nav-wrap { width: 100%; order: 3; }
 .nav-links {
   display: none;
