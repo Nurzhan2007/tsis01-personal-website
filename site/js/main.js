@@ -77,6 +77,21 @@
     });
 
     safeSet(STORAGE_KEY, lang);
+    updateInternalLinks(lang);
+  }
+
+  // Keep ?lang= on internal links so the language survives page changes
+  // even when localStorage is blocked (review C1).
+  function updateInternalLinks(lang) {
+    document.querySelectorAll('a[href$=".html"], a[href*=".html#"], a[href*=".html?"]').forEach(function (a) {
+      var href = a.getAttribute("href");
+      if (/^(https?:|mailto:)/.test(href)) return;
+      var hash = "";
+      var i = href.indexOf("#");
+      if (i !== -1) { hash = href.slice(i); href = href.slice(0, i); }
+      href = href.split("?")[0] + "?lang=" + lang + hash;
+      a.setAttribute("href", href);
+    });
   }
 
   function initLangSwitch() {
@@ -114,7 +129,11 @@
       links.classList.toggle("open", !open);
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") close();
+      // Return focus to the button so keyboard users are not lost (review A3).
+      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        close();
+        toggle.focus();
+      }
     });
     window.addEventListener("resize", function () {
       if (window.innerWidth >= 768) close();
