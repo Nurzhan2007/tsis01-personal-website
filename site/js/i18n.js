@@ -29,7 +29,7 @@ const I18N = {
     "meta.404.title": "Page not found — Nurzhan Kazygul",
     "meta.404.desc": "The requested page does not exist.",
 
-    "home.photoAlt": "Photo of Nurzhan on a university balcony with the Almaty mountains behind",
+    "home.photoAlt": "Portrait photo of Nurzhan",
     "home.hello": "Hi, I'm",
     "home.subtitle": "IT student at KBTU · AI & Software Engineering",
     "home.intro": "I'm a 3rd-year Information Technology student at Kazakh-British Technical University in Almaty. I'm interested in artificial intelligence, machine learning, web development and cybersecurity, and I like building practical software — from backend APIs to user interfaces.",
@@ -150,7 +150,7 @@ const I18N = {
     "meta.404.title": "Страница не найдена — Nurzhan Kazygul",
     "meta.404.desc": "Запрошенная страница не существует.",
 
-    "home.photoAlt": "Фото Нуржана на балконе университета на фоне гор Алматы",
+    "home.photoAlt": "Портретное фото Нуржана",
     "home.hello": "Привет, я",
     "home.subtitle": "Студент IT в КБТУ · ИИ и программная инженерия",
     "home.intro": "Я студент 3-го курса направления «Информационные технологии» в Казахстанско-Британском техническом университете (Алматы). Мне интересны искусственный интеллект, машинное обучение, веб-разработка и кибербезопасность, и я люблю создавать практичные программы — от backend API до пользовательских интерфейсов.",
@@ -271,7 +271,7 @@ const I18N = {
     "meta.404.title": "Бет табылмады — Nurzhan Kazygul",
     "meta.404.desc": "Сұралған бет жоқ.",
 
-    "home.photoAlt": "Нұржанның Алматы тауларының аясында университет балконында түскен суреті",
+    "home.photoAlt": "Нұржанның портреттік суреті",
     "home.hello": "Сәлем, мен",
     "home.subtitle": "ҚБТУ-дің IT студенті · ЖИ және бағдарламалық инженерия",
     "home.intro": "Мен Алматыдағы Қазақстан-Британ техникалық университетінің «Ақпараттық технологиялар» бағытының 3-курс студентімін. Мені жасанды интеллект, машиналық оқыту, веб-әзірлеу және киберқауіпсіздік қызықтырады. Backend API-ден бастап пайдаланушы интерфейстеріне дейін практикалық бағдарламалар жасағанды ұнатамын.",
