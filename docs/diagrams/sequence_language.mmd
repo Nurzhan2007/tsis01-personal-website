@@ -1,0 +1,27 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (page HTML)
+    participant M as main.js
+    participant D as i18n.js (dictionary)
+    participant S as localStorage
+
+    V->>B: opens projects.html?lang=ru
+    B->>M: DOMContentLoaded
+    M->>M: read ?lang parameter
+    alt no ?lang parameter
+        M->>S: getItem("lang")
+        S-->>M: "kk" or null
+        M->>M: fallback: navigator.language, else "en"
+    end
+    M->>D: get dictionary for chosen language
+    D-->>M: key/value strings
+    M->>B: replace text of [data-i18n] elements, title, meta, alt
+    M->>B: set <html lang="ru">, mark active button
+    M->>S: setItem("lang", "ru")
+    V->>B: clicks "ҚАЗ"
+    B->>M: click event
+    M->>D: get "kk" dictionary
+    M->>B: re-render texts, set <html lang="kk">
+    M->>S: setItem("lang", "kk")
+    V->>B: clicks "Education" link
+    B->>M: new page loads, reads "kk" from localStorage

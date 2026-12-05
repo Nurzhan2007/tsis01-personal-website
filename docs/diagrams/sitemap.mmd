@@ -1,0 +1,14 @@
+flowchart TD
+    H["Home<br/>index.html<br/>intro, photo, future plans"]
+    E["Education<br/>education.html<br/>KBTU, major, school, subjects"]
+    P["Projects<br/>projects.html<br/>4 project cards"]
+    A["Activities<br/>activities.html<br/>hobbies, achievements, extracurricular"]
+    C["Contact<br/>contact.html<br/>links, form, privacy statement"]
+    N["404.html<br/>not found"]
+    L{{"Language switcher KZ / RU / EN<br/>(on every page)"}}
+    H --- E
+    H --- P
+    H --- A
+    H --- C
+    N -.-> H
+    L -.- H & E & P & A & C

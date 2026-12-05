@@ -1,0 +1,60 @@
+classDiagram
+    direction LR
+    class HTMLPage {
+        +header: Header
+        +main: sections [data-i18n]
+        +footer: Footer
+        +body[data-page]
+    }
+    class Header {
+        +nav links (5)
+        +menuToggle button
+        +LanguageSwitcher
+    }
+    class I18nDictionary {
+        <<js/i18n.js>>
+        +en: Object
+        +ru: Object
+        +kk: Object
+    }
+    class LanguageEngine {
+        <<js/main.js>>
+        +detectLang() string
+        +applyLang(lang)
+        +t(key) string
+    }
+    class Navigation {
+        <<js/main.js>>
+        +highlightCurrent()
+        +toggleMobileMenu()
+    }
+    class ContactForm {
+        <<js/main.js>>
+        +validate() bool
+        +showError(field, key)
+        +openMailto()
+    }
+    class RevealAnimation {
+        <<js/main.js>>
+        +IntersectionObserver
+        +respects prefers-reduced-motion
+    }
+    class StyleSheet {
+        <<css/style.css>>
+        +CSS variables
+        +responsive grid
+        +media queries
+    }
+    class LocalStorage {
+        <<browser>>
+        +lang
+    }
+    HTMLPage *-- Header
+    Header ..> LanguageEngine : click KZ/RU/EN
+    LanguageEngine --> I18nDictionary : reads
+    LanguageEngine --> LocalStorage : saves choice
+    LanguageEngine --> HTMLPage : updates text, lang, title
+    ContactForm --> LanguageEngine : t(error key)
+    HTMLPage ..> StyleSheet : styled by
+    HTMLPage ..> Navigation
+    HTMLPage ..> RevealAnimation
