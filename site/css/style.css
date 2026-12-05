@@ -234,6 +234,7 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--
 
 .site-footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: .9rem; color: var(--muted); }
 .footer-inner { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; align-items: center; }
+.copyright { margin: 0; }
 .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
 .footer-links a { color: var(--muted); }
 .footer-links a:hover { color: var(--accent); }
