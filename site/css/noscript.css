@@ -1,0 +1,6 @@
+/* Loaded only when JavaScript is disabled (via <noscript>).
+   Without JS the mobile menu button and language switcher cannot work,
+   so show the navigation as a plain list and hide the controls. */
+.menu-toggle, .lang-switch { display: none !important; }
+.nav-links { display: flex !important; flex-wrap: wrap; flex-direction: row; gap: 4px; padding: 4px 0 10px; }
+.reveal { opacity: 1 !important; transform: none !important; }
