@@ -3,7 +3,8 @@
 Three-language (Kazakh / Russian / English) personal portfolio website, built for the
 **Software Engineering — TSIS #01 "Vibe-Coded Personal Website"** assignment at KBTU.
 
-- **Live site:** https://YOUR-SUBDOMAIN.freedev.app *(replace after deployment)*
+- **Live site:** https://nurzhan-kazygul.freedev.app
+- **Repository:** https://github.com/Nurzhan2007/tsis01-personal-website
 - **Author:** Nurzhan Kazygul (IT3-2401AI)
 - **AI coding assistant:** Claude (Anthropic), model Claude Opus 5.5, used via claude.ai
 
