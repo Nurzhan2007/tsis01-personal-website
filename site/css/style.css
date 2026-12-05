@@ -36,6 +36,9 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
 
+/* main is only the skip-link target; no focus frame in Safari (defect D-08). */
+main:focus, main:focus-visible { outline: none; }
+
 :focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
